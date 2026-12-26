@@ -1,0 +1,10 @@
+VERIFICATION SUMMARY (independent re-run, 2026-12-27)
+
+**Overall Verdict: PASS (5 / 5)**
+| 1 | Re-run `product/run_examples.py` and record real output | **PASS** |
+| 2 | Independent Python `zoneinfo` verification (`Europe/Berlin`) | **PASS** |
+| 3 | Spot-verify upstream failure claims (`bin/ltlc`, line 11 `::`, lines 132–139 stub) | **PASS** |
+| 4 | Audit `product/tz-tutorial.md` (evidence match + separation of original API / adapted example / upstream limits) | **PASS** (3 minor stylistic notes) |
+| 5 | Verify negative control (`evidence/negative-control.log` + live boundary tests) | **PASS** |
+## 1. Example Runner Re-Execution — **PASS**
+PASS | offsets, abbreviations, candidates and both change boundaries
